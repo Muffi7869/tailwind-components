@@ -67,6 +67,15 @@
     <button class="px-4 rounded-lg bg-slate-900 text-white text-sm">Subscribe</button>
   </form>
 
+  <!-- range + file -->
+  <div class="space-y-4">
+    <input type="range" min="0" max="100" value="40" class="w-full accent-indigo-600" />
+    <label class="flex flex-col items-center justify-center h-32 rounded-xl border-2 border-dashed border-slate-300 text-slate-500 text-sm cursor-pointer hover:border-indigo-400 hover:text-indigo-600">
+      Drop a file or click to upload
+      <input type="file" class="hidden" />
+    </label>
+  </div>
+
   </div>
 </body>
 </html>
