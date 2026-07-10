@@ -1,0 +1,5 @@
+/* reusable classes with @apply, built with the tailwind cli:
+   npx tailwindcss -i css/components.css -o dist/styles.css --watch */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
