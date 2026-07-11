@@ -35,3 +35,8 @@
   .badge-green { @apply badge bg-emerald-100 text-emerald-700; }
   .badge-red { @apply badge bg-rose-100 text-rose-700; }
 }
+
+@layer components {
+  .container-narrow { @apply max-w-3xl mx-auto px-6; }
+  .section { @apply py-16 md:py-24; }
+}
