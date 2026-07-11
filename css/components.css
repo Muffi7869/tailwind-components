@@ -19,3 +19,8 @@
   .btn-primary { @apply btn bg-indigo-600 text-white hover:bg-indigo-500; }
   .btn-ghost { @apply btn text-slate-700 hover:bg-slate-100; }
 }
+
+@layer components {
+  .card { @apply bg-white rounded-xl p-6 shadow-sm ring-1 ring-slate-200; }
+  .card-title { @apply font-semibold text-lg; }
+}
