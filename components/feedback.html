@@ -59,6 +59,12 @@
     <div class="flex-1 space-y-2 py-1"><div class="h-3 bg-slate-200 rounded w-3/4"></div><div class="h-3 bg-slate-200 rounded w-1/2"></div></div>
   </div>
 
+  <!-- tooltip (group hover) -->
+  <div class="relative group w-fit">
+    <button class="px-3 py-1.5 rounded-md ring-1 ring-slate-300 text-sm bg-white">Hover me</button>
+    <span class="pointer-events-none absolute left-1/2 -translate-x-1/2 -top-9 whitespace-nowrap rounded bg-slate-800 text-white text-xs px-2 py-1 opacity-0 group-hover:opacity-100 transition">Tooltip with pure css</span>
+  </div>
+
   </div>
 </body>
 </html>
