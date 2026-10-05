@@ -12,3 +12,11 @@ ui components i rebuilt to learn tailwind. every page is a single html file usin
 - `feedback.html` - alerts, badges, toasts, progress, skeleton loaders, tooltips
 - `heroes.html` - hero sections, logo cloud, stats, feature grid, cta
 - `tables.html` - tables, stacked lists, description lists, timeline
+
+## pages
+
+full page layouts built from the components above:
+
+- `dashboard.html` - sidebar + kpi cards + a bar chart made of divs + live queue table (hospital ops theme)
+- `portfolio.html` - personal site template with a dark mode toggle
+- `auth.html` - sign in, social buttons, otp input, password strength meter
