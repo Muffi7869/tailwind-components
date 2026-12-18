@@ -20,3 +20,4 @@ full page layouts built from the components above:
 - `dashboard.html` - sidebar + kpi cards + a bar chart made of divs + live queue table (hospital ops theme)
 - `portfolio.html` - personal site template with a dark mode toggle
 - `auth.html` - sign in, social buttons, otp input, password strength meter
+- `kanban.html` - sprint board with a wip limit on the in progress column
